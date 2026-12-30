@@ -1,6 +1,6 @@
 {
     "codewithkyrian/transformers-php": {
-        "stars": 759,
+        "stars": 772,
         "topics": [
             "huggingface",
             "ml",
@@ -9,7 +9,7 @@
         ]
     },
     "danielefavi/brainy": {
-        "stars": 17,
+        "stars": 16,
         "topics": []
     },
     "jbboehr/polynomialregression.php": {
@@ -32,7 +32,7 @@
         "topics": []
     },
     "rindow/rindow-neuralnetworks": {
-        "stars": 85,
+        "stars": 86,
         "topics": [
             "cnn",
             "dl",
@@ -51,7 +51,7 @@
         ]
     },
     "rubixml/rubixml": {
-        "stars": 2199,
+        "stars": 2219,
         "topics": [
             "analytics",
             "anomaly-detection",
@@ -65,7 +65,7 @@
         ]
     },
     "angeloskath/php-nlp-tools": {
-        "stars": 764,
+        "stars": 763,
         "topics": []
     },
     "ankane/mitie-php": {
@@ -76,7 +76,7 @@
         ]
     },
     "davmixcool/php-sentiment-analyzer": {
-        "stars": 134,
+        "stars": 135,
         "topics": []
     },
     "friteuseb/nlp_tools": {
@@ -84,11 +84,11 @@
         "topics": []
     },
     "googlei18n/myanmar-tools": {
-        "stars": 264,
+        "stars": 270,
         "topics": []
     },
     "patrickschur/language-detection": {
-        "stars": 854,
+        "stars": 857,
         "topics": [
             "language",
             "language-detection",
@@ -99,7 +99,7 @@
         ]
     },
     "rubixml/sentiment": {
-        "stars": 117,
+        "stars": 119,
         "topics": [
             "backpropagation",
             "dataset",
@@ -128,7 +128,7 @@
         "topics": []
     },
     "voku/stop-words": {
-        "stars": 90,
+        "stars": 92,
         "topics": [
             "hacktoberfest",
             "php",
@@ -148,7 +148,7 @@
         ]
     },
     "aschmelyun/subvert": {
-        "stars": 868,
+        "stars": 866,
         "topics": [
             "chatgpt",
             "openai",
@@ -159,7 +159,7 @@
         ]
     },
     "b7s/fluentvision": {
-        "stars": 5,
+        "stars": 7,
         "topics": [
             "laravel",
             "llm",
@@ -171,7 +171,7 @@
         ]
     },
     "intervention/image": {
-        "stars": 14350,
+        "stars": 14394,
         "topics": [
             "gd",
             "image",
@@ -181,15 +181,15 @@
         ]
     },
     "jcupitt/libvips": {
-        "stars": 69,
+        "stars": 70,
         "topics": []
     },
     "mailmug/php-dlib": {
-        "stars": 12,
+        "stars": 13,
         "topics": []
     },
     "php-opencv/php-opencv": {
-        "stars": 365,
+        "stars": 364,
         "topics": [
             "caffe",
             "darknet",
@@ -206,7 +206,7 @@
         ]
     },
     "brick/math": {
-        "stars": 2150,
+        "stars": 2188,
         "topics": [
             "arbitrary-precision",
             "bcmath",
@@ -227,7 +227,7 @@
         ]
     },
     "markrogoyski/math-php": {
-        "stars": 2411,
+        "stars": 2417,
         "topics": [
             "algebra",
             "combinatorics",
@@ -258,7 +258,7 @@
         ]
     },
     "numphp/numphp": {
-        "stars": 145,
+        "stars": 143,
         "topics": [
             "complex-numbers",
             "linear-algebra",
@@ -294,7 +294,7 @@
         ]
     },
     "rubixml/numpower": {
-        "stars": 21,
+        "stars": 23,
         "topics": [
             "ndarray",
             "tensor"
@@ -318,31 +318,44 @@
         ]
     },
     "phpmlkit/ndarray": {
-        "stars": 50,
+        "stars": 51,
         "topics": []
     },
     "krakjoe/ort": {
-        "stars": 143,
+        "stars": 140,
         "topics": []
     },
     "ankane/onnxruntime-php": {
-        "stars": 150,
+        "stars": 153,
         "topics": []
     },
     "displacetech/ext-infer": {
-        "stars": 5,
-        "topics": []
+        "stars": 9,
+        "topics": [
+            "embeddings",
+            "gguf",
+            "inference",
+            "llama-cpp",
+            "llm",
+            "local-ai",
+            "php",
+            "php-extension",
+            "rag",
+            "reranking",
+            "rust",
+            "structured-output"
+        ]
     },
     "phpmlkit/onnxruntime": {
-        "stars": 8,
+        "stars": 9,
         "topics": []
     },
     "swoole/phpy": {
-        "stars": 648,
+        "stars": 653,
         "topics": []
     },
     "aiaccess/ai-access": {
-        "stars": 54,
+        "stars": 70,
         "topics": [
             "ai",
             "anthropic",
@@ -358,7 +371,7 @@
         ]
     },
     "aimeos/prisma": {
-        "stars": 195,
+        "stars": 253,
         "topics": [
             "api",
             "llm",
@@ -371,7 +384,7 @@
         "topics": []
     },
     "ardagnsrn/ollama-php": {
-        "stars": 210,
+        "stars": 216,
         "topics": [
             "llama",
             "llama3",
@@ -393,7 +406,7 @@
         ]
     },
     "cognesy/instructor-php": {
-        "stars": 320,
+        "stars": 328,
         "topics": [
             "agents",
             "ai",
@@ -404,7 +417,7 @@
         ]
     },
     "deepseek-php/deepseek-php-client": {
-        "stars": 466,
+        "stars": 480,
         "topics": [
             "ai",
             "api-client",
@@ -428,7 +441,7 @@
         ]
     },
     "dtyq/magic": {
-        "stars": 4889,
+        "stars": 5097,
         "topics": [
             "agent",
             "agi",
@@ -448,11 +461,11 @@
         "topics": []
     },
     "funkyoz/mulagent": {
-        "stars": 8,
+        "stars": 9,
         "topics": []
     },
     "google-gemini-php/client": {
-        "stars": 410,
+        "stars": 414,
         "topics": [
             "gemini",
             "gemini-api",
@@ -474,11 +487,11 @@
         ]
     },
     "carmelosantana/php-agents": {
-        "stars": 1,
+        "stars": 2,
         "topics": []
     },
     "llm-agents-php/agents": {
-        "stars": 167,
+        "stars": 168,
         "topics": [
             "llm",
             "llm-agents",
@@ -489,7 +502,7 @@
         ]
     },
     "llm-agents-php/prompt-generator": {
-        "stars": 7,
+        "stars": 8,
         "topics": [
             "llm-agent",
             "llm-prompting",
@@ -498,7 +511,7 @@
         ]
     },
     "mozex/anthropic-php": {
-        "stars": 48,
+        "stars": 49,
         "topics": [
             "ai",
             "anthropic",
@@ -576,407 +589,1098 @@
         ]
     },
     "sarfraznawaz2005/ai-team": {
-        "stars": null,
+        "stars": 11,
         "topics": []
     },
     "eliaspereirah/searchaugmentedllm": {
-        "stars": null,
-        "topics": []
+        "stars": 9,
+        "topics": [
+            "google-search-api",
+            "grounding-llms",
+            "llm",
+            "rag",
+            "rerank",
+            "reranker",
+            "reranking"
+        ]
     },
     "skito/aipi-php": {
-        "stars": null,
-        "topics": []
+        "stars": 38,
+        "topics": [
+            "anthropic",
+            "ai",
+            "google-deepmind",
+            "llm",
+            "openai",
+            "php",
+            "xai"
+        ]
     },
     "softcreatr/php-mistral-ai-sdk": {
-        "stars": null,
-        "topics": []
+        "stars": 19,
+        "topics": [
+            "ai",
+            "api",
+            "api-client",
+            "api-wrapper",
+            "gpt",
+            "gpt-3",
+            "gpt-4",
+            "hacktoberfest",
+            "llama",
+            "ml",
+            "mistral",
+            "nlp",
+            "perplexity",
+            "php",
+            "replit",
+            "sdk"
+        ]
     },
     "takaaki-mizuno/php-llm-json-adapter": {
-        "stars": null,
+        "stars": 1,
         "topics": []
     },
     "thojou/php-llm-documents": {
-        "stars": null,
+        "stars": 7,
         "topics": []
     },
     "utopia-php/agents": {
-        "stars": null,
+        "stars": 12,
         "topics": []
     },
     "univeros/framework": {
-        "stars": null,
-        "topics": []
+        "stars": 22,
+        "topics": [
+            "framework",
+            "micro",
+            "php",
+            "univeros"
+        ]
     },
     "logiscape/mcp-sdk-php": {
-        "stars": null,
+        "stars": 372,
         "topics": []
     },
     "manuelkiessling/php-ai-tool-bridge": {
-        "stars": null,
-        "topics": []
+        "stars": 75,
+        "topics": [
+            "agent",
+            "ai",
+            "gpt",
+            "plugin"
+        ]
     },
     "neuron-core/llm-classifier": {
-        "stars": null,
-        "topics": []
+        "stars": 9,
+        "topics": [
+            "agentic-ai",
+            "agentic-frameworks",
+            "ai",
+            "llm",
+            "llm-router",
+            "php"
+        ]
     },
     "neuron-core/youtube-ai-agent": {
-        "stars": null,
-        "topics": []
+        "stars": 29,
+        "topics": [
+            "ai",
+            "ai-agents",
+            "ai-assistant",
+            "llm",
+            "php",
+            "video-ai",
+            "video-analysis",
+            "youtube"
+        ]
     },
     "prism-php/relay": {
-        "stars": null,
-        "topics": []
+        "stars": 154,
+        "topics": [
+            "ai",
+            "laravel",
+            "llm",
+            "mcp",
+            "mcp-client",
+            "prism"
+        ]
     },
     "symfony/mcp-sdk": {
-        "stars": null,
-        "topics": []
+        "stars": 45,
+        "topics": [
+            "ai",
+            "llm",
+            "symfony",
+            "symfony-ai"
+        ]
     },
     "b7s/fluentvox": {
-        "stars": null,
+        "stars": 90,
         "topics": []
     },
     "b7s/whisper-php": {
-        "stars": null,
-        "topics": []
+        "stars": 24,
+        "topics": [
+            "ai",
+            "laravel",
+            "php",
+            "php8",
+            "speech-recognition",
+            "speech-to-text",
+            "talk",
+            "text",
+            "whisper",
+            "whisper-ai",
+            "whisper-cpp"
+        ]
     },
     "codewithkyrian/tokenizers-php": {
-        "stars": null,
-        "topics": []
+        "stars": 22,
+        "topics": [
+            "php",
+            "tokenization",
+            "tokenizers"
+        ]
     },
     "gioni06/gpt3tokenizer": {
-        "stars": null,
+        "stars": 83,
         "topics": []
     },
     "helgesverre/toon-php": {
-        "stars": null,
-        "topics": []
+        "stars": 135,
+        "topics": [
+            "ai",
+            "data-format",
+            "llm",
+            "php",
+            "serialization",
+            "token-compression",
+            "toon"
+        ]
     },
     "rahuldey12/tiktoken-php": {
-        "stars": null,
-        "topics": []
+        "stars": 9,
+        "topics": [
+            "bpe-tokenizer",
+            "special-tokens",
+            "tiktoken",
+            "tiktoken-php"
+        ]
     },
     "yethee/tiktoken-php": {
-        "stars": null,
+        "stars": 166,
         "topics": []
     },
     "algolia/algoliasearch-client-php": {
-        "stars": null,
-        "topics": []
+        "stars": 696,
+        "topics": [
+            "algolia",
+            "algolia-search",
+            "api-client",
+            "faceted-search",
+            "geo-search",
+            "php",
+            "search",
+            "search-engine",
+            "search-synonyms"
+        ]
     },
     "b7s/neuraphp": {
-        "stars": null,
-        "topics": []
+        "stars": 17,
+        "topics": [
+            "ai",
+            "embedded",
+            "embeddings",
+            "laravel",
+            "local",
+            "php",
+            "vector"
+        ]
     },
     "codewithkyrian/chromadb-php": {
-        "stars": null,
+        "stars": 84,
         "topics": []
     },
     "hkulekci/qdrant-php": {
-        "stars": null,
-        "topics": []
+        "stars": 184,
+        "topics": [
+            "php",
+            "php-client",
+            "qdrant",
+            "qdrant-vector-database"
+        ]
     },
     "llm-agents-php/vector-storage": {
-        "stars": null,
+        "stars": 2,
         "topics": []
     },
     "llphant/llphant": {
-        "stars": null,
-        "topics": []
+        "stars": 1722,
+        "topics": [
+            "agent",
+            "autophp",
+            "embeddings",
+            "genai",
+            "generative-ai",
+            "gpt4",
+            "langchain",
+            "laravel",
+            "llamaindex",
+            "openai",
+            "php",
+            "symfony",
+            "vector-database"
+        ]
     },
     "meilisearch/meilisearch-php": {
-        "stars": null,
-        "topics": []
+        "stars": 761,
+        "topics": [
+            "client",
+            "meilisearch",
+            "php",
+            "sdk"
+        ]
     },
     "pgvector/pgvector": {
-        "stars": null,
-        "topics": []
+        "stars": 24155,
+        "topics": [
+            "approximate-nearest-neighbor-search",
+            "nearest-neighbor-search"
+        ]
     },
     "pgvector/pgvector-php": {
-        "stars": null,
+        "stars": 199,
         "topics": []
     },
     "probots-io/pinecone-php": {
-        "stars": null,
-        "topics": []
+        "stars": 74,
+        "topics": [
+            "ai",
+            "php",
+            "pinecone",
+            "vector"
+        ]
     },
     "redis-applied-ai/redis-vector-php": {
-        "stars": null,
+        "stars": 12,
         "topics": []
     },
     "voyanara/milvus-php-sdk": {
-        "stars": null,
+        "stars": 6,
         "topics": []
     },
     "cocur/slugify": {
-        "stars": null,
-        "topics": []
+        "stars": 2890,
+        "topics": [
+            "language",
+            "latte",
+            "nette",
+            "php",
+            "silex",
+            "slugify",
+            "symfony",
+            "twig",
+            "twig-extension",
+            "zend-framework"
+        ]
     },
     "flow-php/flow": {
-        "stars": null,
-        "topics": []
+        "stars": 888,
+        "topics": [
+            "csv",
+            "data-engineering",
+            "data-pipeline",
+            "data-processing",
+            "dataframe",
+            "etl",
+            "flow-php",
+            "json",
+            "parquet",
+            "php"
+        ]
     },
     "thephpleague/csv": {
-        "stars": null,
-        "topics": []
+        "stars": 3484,
+        "topics": [
+            "csv",
+            "csv-converter",
+            "csv-document",
+            "csv-filter",
+            "csv-query",
+            "php"
+        ]
     },
     "paperdoc-dev/paperdoc-lib": {
-        "stars": null,
+        "stars": 141,
         "topics": []
     },
     "php-ds/ext-ds": {
-        "stars": null,
-        "topics": []
+        "stars": 2150,
+        "topics": [
+            "data-structures",
+            "extension",
+            "pecl",
+            "php"
+        ]
     },
     "spatie/data-transfer-object": {
-        "stars": null,
-        "topics": []
+        "stars": 2216,
+        "topics": [
+            "objects",
+            "php",
+            "value"
+        ]
     },
     "symfony/serializer": {
-        "stars": null,
-        "topics": []
+        "stars": 2531,
+        "topics": [
+            "component",
+            "php",
+            "symfony",
+            "symfony-component"
+        ]
     },
     "deeplcom/deepl-php": {
-        "stars": null,
-        "topics": []
+        "stars": 258,
+        "topics": [
+            "api",
+            "deepl",
+            "i18n",
+            "language",
+            "official",
+            "php",
+            "translation",
+            "translator"
+        ]
     },
     "distantmagic/resonance": {
-        "stars": null,
-        "topics": []
+        "stars": 230,
+        "topics": [
+            "ai",
+            "framework",
+            "llamacpp",
+            "llm",
+            "php",
+            "swoole"
+        ]
     },
     "garyblankenship/mcp-php": {
-        "stars": null,
+        "stars": 25,
         "topics": []
     },
     "googleapis/google-cloud-php": {
-        "stars": null,
-        "topics": []
+        "stars": 1181,
+        "topics": [
+            "google-cloud-platform",
+            "php"
+        ]
     },
     "grpc/grpc-php": {
-        "stars": null,
+        "stars": 515,
         "topics": []
     },
     "hossambalaha/deep-learning-classification-system-using-php-and-keras": {
-        "stars": null,
+        "stars": 3,
         "topics": []
     },
     "neuron-core/neuron-ai": {
-        "stars": null,
-        "topics": []
+        "stars": 2217,
+        "topics": [
+            "agent",
+            "agentic-ai",
+            "agentic-framework",
+            "agents",
+            "ai",
+            "llm",
+            "llm-inference",
+            "llms",
+            "php",
+            "vector-database"
+        ]
     },
     "nlpcloud/nlpcloud-php": {
-        "stars": null,
-        "topics": []
+        "stars": 23,
+        "topics": [
+            "ad-generator",
+            "chatbot",
+            "code-generation",
+            "embeddings",
+            "grammar-correction",
+            "intent-classification",
+            "keyword-extraction",
+            "language-detection",
+            "machine-translation",
+            "ner",
+            "nlp",
+            "paraphrasing",
+            "question-answering",
+            "semantic-similarity",
+            "sentiment-analysis",
+            "text-classification",
+            "text-generation",
+            "text-summarization",
+            "tokenization"
+        ]
     },
     "apphp/pretty-print": {
-        "stars": null,
-        "topics": []
+        "stars": 9,
+        "topics": [
+            "array-formatting",
+            "data-formatting",
+            "matrix-format",
+            "php",
+            "pretty-print",
+            "pretty-printer",
+            "printer",
+            "tensor-formatting"
+        ]
     },
     "context-hub/generator": {
-        "stars": null,
-        "topics": []
+        "stars": 346,
+        "topics": [
+            "context",
+            "context-aware-ai",
+            "context-engineering",
+            "context-extractor",
+            "hacktoberfest",
+            "instructions",
+            "llm",
+            "mcp",
+            "mcp-server",
+            "mcp-servers",
+            "mcp-tools",
+            "php",
+            "prompt-engineering",
+            "vibe-coding"
+        ]
     },
     "guanguans/ai-commit": {
-        "stars": null,
-        "topics": []
+        "stars": 389,
+        "topics": [
+            "ai",
+            "bito",
+            "changelog",
+            "chat",
+            "chatgpt",
+            "commit",
+            "commit-message",
+            "commitizen",
+            "commitlint",
+            "conventional",
+            "conventional-commit",
+            "copilot",
+            "git",
+            "git-diff",
+            "github",
+            "gpt",
+            "keepachangelog",
+            "model",
+            "models",
+            "openai"
+        ]
     },
     "hiblaphp/http-client": {
-        "stars": null,
+        "stars": 15,
         "topics": []
     },
     "joshembling/laragenie": {
-        "stars": null,
-        "topics": []
+        "stars": 148,
+        "topics": [
+            "ai",
+            "laragenie",
+            "laravel",
+            "openai",
+            "openai-api",
+            "php",
+            "pinecone",
+            "pineconedb"
+        ]
     },
     "mariorazo97/single-file-php-ai": {
-        "stars": null,
+        "stars": 55,
         "topics": []
     },
     "nunomaduro/collision": {
-        "stars": null,
-        "topics": []
+        "stars": 4664,
+        "topics": [
+            "cli",
+            "collision",
+            "console",
+            "errors",
+            "exceptions",
+            "hacktoberfest",
+            "laravel",
+            "php"
+        ]
     },
     "php-fig/log": {
-        "stars": null,
-        "topics": []
+        "stars": 10416,
+        "topics": [
+            "psr-3"
+        ]
     },
     "symfony/console": {
-        "stars": null,
-        "topics": []
+        "stars": 9808,
+        "topics": [
+            "cli",
+            "command-line",
+            "component",
+            "console",
+            "php",
+            "symfony",
+            "symfony-component",
+            "terminal"
+        ]
     },
     "symfony/http-client": {
-        "stars": null,
-        "topics": []
+        "stars": 2028,
+        "topics": [
+            "component",
+            "http",
+            "php",
+            "symfony",
+            "symfony-component"
+        ]
     },
     "artisan-build/llm": {
-        "stars": null,
+        "stars": 0,
         "topics": []
     },
     "builtbyberry/laravel-swarm": {
-        "stars": null,
+        "stars": 35,
         "topics": []
     },
     "borahlabs/llm-port-laravel": {
-        "stars": null,
+        "stars": 2,
         "topics": []
     },
     "capevace/llm-magic": {
-        "stars": null,
-        "topics": []
+        "stars": 5,
+        "topics": [
+            "ai",
+            "anthropic",
+            "developer-productivity",
+            "gemini",
+            "gpt-4",
+            "laravel",
+            "laravel-package",
+            "llm",
+            "openai",
+            "php",
+            "php-library"
+        ]
     },
     "coding-wisely/taskallama": {
         "stars": null,
         "topics": []
     },
     "grok-php/laravel": {
-        "stars": null,
-        "topics": []
+        "stars": 167,
+        "topics": [
+            "ai-api",
+            "ai-assistant",
+            "ai-powered-applications",
+            "ai-sdk",
+            "chatbot",
+            "laravel",
+            "laravel-ai",
+            "ml",
+            "php-ai-sdk",
+            "rest-api",
+            "x-ai",
+            "x-ai-grok",
+            "x-ai-grok-2"
+        ]
     },
     "laravel/ai": {
-        "stars": null,
+        "stars": 1317,
         "topics": []
     },
     "laravel/boost": {
-        "stars": null,
-        "topics": []
+        "stars": 3717,
+        "topics": [
+            "ai",
+            "dev",
+            "laravel"
+        ]
     },
     "maestroerror/laragent": {
-        "stars": null,
-        "topics": []
+        "stars": 647,
+        "topics": [
+            "ai",
+            "ai-agents",
+            "framework",
+            "laravel",
+            "laravel-package"
+        ]
     },
     "moe-mizrak/laravel-openrouter": {
-        "stars": null,
-        "topics": []
+        "stars": 160,
+        "topics": [
+            "ai",
+            "all-llms",
+            "api",
+            "gpt",
+            "laravel",
+            "llms",
+            "multiple-llm",
+            "multiple-models",
+            "openrouter",
+            "php8"
+        ]
     },
     "mozex/anthropic-laravel": {
-        "stars": null,
-        "topics": []
+        "stars": 75,
+        "topics": [
+            "ai",
+            "anthropic",
+            "api-client",
+            "claude",
+            "facades",
+            "generative-ai",
+            "laravel",
+            "llm",
+            "php",
+            "sdk",
+            "streaming"
+        ]
     },
     "neuron-core/neuron-laravel": {
-        "stars": null,
-        "topics": []
+        "stars": 126,
+        "topics": [
+            "agentic-ai",
+            "agentic-framework",
+            "agentic-workflow",
+            "ai",
+            "ai-agents",
+            "llm",
+            "rag"
+        ]
     },
     "atlas-php/atlas": {
-        "stars": null,
-        "topics": []
+        "stars": 56,
+        "topics": [
+            "agentic-ai",
+            "agents",
+            "ai",
+            "ai-tools",
+            "anthropic",
+            "atlas",
+            "gemini",
+            "laravel",
+            "laravel-ai-sdk",
+            "laravel-package",
+            "openai",
+            "prismphp"
+        ]
     },
     "openai-php/laravel": {
-        "stars": null,
-        "topics": []
+        "stars": 3766,
+        "topics": [
+            "client",
+            "laravel",
+            "open-ai"
+        ]
     },
     "opgginc/laravel-mcp-server": {
-        "stars": null,
-        "topics": []
+        "stars": 331,
+        "topics": [
+            "ai",
+            "laravel",
+            "laravel-package",
+            "llm",
+            "mcp",
+            "php",
+            "sse"
+        ]
     },
     "paparascal2020/sidekick": {
-        "stars": null,
-        "topics": []
+        "stars": 30,
+        "topics": [
+            "ai",
+            "claude-ai",
+            "cohere",
+            "laravel-package",
+            "mistralai",
+            "open-source",
+            "openai"
+        ]
     },
     "php-mcp/laravel": {
-        "stars": null,
+        "stars": 477,
         "topics": []
     },
     "promptlyagentai/promptlyagent": {
-        "stars": null,
-        "topics": []
+        "stars": 12,
+        "topics": [
+            "agent",
+            "agentic-ai",
+            "ai",
+            "harness",
+            "laravel"
+        ]
     },
     "shawnveltman/laravel-openai": {
-        "stars": null,
+        "stars": 0,
         "topics": []
     },
     "vizra-ai/vizra-adk": {
-        "stars": null,
-        "topics": []
+        "stars": 295,
+        "topics": [
+            "agent-framework",
+            "ai",
+            "ai-agents",
+            "ai-tools",
+            "anthropic",
+            "autonomous-agents",
+            "gemini",
+            "laravel",
+            "laravel-package",
+            "llm",
+            "openai",
+            "php"
+        ]
     },
     "rahasistiyakofficial/laravel-ai-integration": {
-        "stars": null,
+        "stars": 1,
         "topics": []
     },
     "jeremysalmon/laravelllmcontext": {
-        "stars": null,
+        "stars": 1,
         "topics": []
     },
     "prism-php/prism": {
-        "stars": null,
-        "topics": []
+        "stars": 2430,
+        "topics": [
+            "ai",
+            "anthropic",
+            "claude",
+            "hacktoberfest",
+            "laravel",
+            "llm",
+            "ollama",
+            "openai",
+            "php"
+        ]
     },
     "spatie/laravel-data": {
-        "stars": null,
-        "topics": []
+        "stars": 1804,
+        "topics": [
+            "laravel",
+            "php"
+        ]
     },
     "capevace/ai-translations-for-laravel": {
-        "stars": null,
-        "topics": []
+        "stars": 8,
+        "topics": [
+            "ai",
+            "anthropic",
+            "automation",
+            "gemini",
+            "laravel",
+            "laravel-package",
+            "llm",
+            "localization",
+            "openai",
+            "php",
+            "translation"
+        ]
     },
     "jayeshmepani/laravel-gemini-translator": {
         "stars": null,
         "topics": []
     },
     "subhashladumor1/laravel-ai-guard": {
-        "stars": null,
-        "topics": []
+        "stars": 30,
+        "topics": [
+            "ai-billing",
+            "ai-budget-management",
+            "ai-cost-control",
+            "ai-cost-optimization",
+            "ai-guard",
+            "ai-monitoring",
+            "laravel",
+            "laravel-ai",
+            "laravel-ai-guard",
+            "laravel-ai-sdk",
+            "laravel-framework",
+            "laravel-saas",
+            "llm",
+            "openai",
+            "php",
+            "php-ai",
+            "subhash-ladumor",
+            "subhashladumor",
+            "token-usage"
+        ]
     },
     "redberryproducts/mcp-client-laravel": {
-        "stars": null,
-        "topics": []
+        "stars": 13,
+        "topics": [
+            "agent-integration",
+            "ai-agents",
+            "ai-framework",
+            "chatbot",
+            "context",
+            "laravel",
+            "laravel-ai",
+            "laravel-package",
+            "llm",
+            "mcp",
+            "mcp-client",
+            "memory",
+            "openai",
+            "php",
+            "prompt-engineering",
+            "redberry",
+            "tools"
+        ]
     },
     "prismaticoder/laravel-prompt-manager": {
-        "stars": null,
-        "topics": []
+        "stars": 7,
+        "topics": [
+            "ai",
+            "laravel",
+            "laravel-package",
+            "llm",
+            "nlp",
+            "prompt-engineering"
+        ]
     },
     "sabatinomasala/laravel-llm-prompt": {
-        "stars": null,
+        "stars": 5,
         "topics": []
     },
     "laravel/scout": {
-        "stars": null,
-        "topics": []
+        "stars": 1683,
+        "topics": [
+            "algolia",
+            "laravel",
+            "meilisearch",
+            "search"
+        ]
     },
     "teamtnt/laravel-scout-tntsearch-driver": {
-        "stars": null,
-        "topics": []
+        "stars": 1134,
+        "topics": [
+            "hacktoberfest",
+            "laravel",
+            "laravel-package",
+            "laravel-scout",
+            "tntsearch",
+            "tntsearch-driver"
+        ]
     },
     "openai-php/symfony": {
-        "stars": null,
-        "topics": []
+        "stars": 221,
+        "topics": [
+            "client",
+            "open-ai",
+            "symfony"
+        ]
     },
     "symfony/ai": {
-        "stars": null,
-        "topics": []
+        "stars": 1263,
+        "topics": [
+            "ai",
+            "php",
+            "symfony"
+        ]
     },
     "soleinjast/symfony-markdown-response-bundle": {
-        "stars": null,
+        "stars": 7,
         "topics": []
     },
     "symfony/ai-agent": {
-        "stars": null,
-        "topics": []
+        "stars": 36,
+        "topics": [
+            "agent",
+            "ai",
+            "llm",
+            "symfony",
+            "symfony-ai"
+        ]
     },
     "symfony/ai-bundle": {
-        "stars": null,
-        "topics": []
+        "stars": 34,
+        "topics": [
+            "ai",
+            "llm",
+            "symfony",
+            "symfony-ai"
+        ]
     },
     "symfony/ai-platform": {
-        "stars": null,
-        "topics": []
+        "stars": 55,
+        "topics": [
+            "ai",
+            "aimlapi",
+            "albert",
+            "amazeeai",
+            "anthropic",
+            "azure",
+            "bedrock",
+            "cerebras",
+            "dockermodelrunner",
+            "edenai",
+            "elevenlabs",
+            "fireworks",
+            "gemini",
+            "higgsfield",
+            "huggingface",
+            "inference",
+            "litellm",
+            "llm",
+            "symfony",
+            "symfony-ai"
+        ]
     },
     "symfony/ai-store": {
-        "stars": null,
-        "topics": []
+        "stars": 25,
+        "topics": [
+            "ai",
+            "azure",
+            "chromadb",
+            "clickhouse",
+            "cloudflare",
+            "elasticsearch",
+            "llm",
+            "mariadb",
+            "meilisearch",
+            "milvus",
+            "mongodb",
+            "neo4j",
+            "opensearch",
+            "pinecone",
+            "postgres",
+            "qdrant",
+            "supabase",
+            "surrealdb",
+            "symfony",
+            "symfony-ai"
+        ]
     },
     "symfony/mcp-bundle": {
-        "stars": null,
-        "topics": []
+        "stars": 60,
+        "topics": [
+            "ai",
+            "llm",
+            "symfony",
+            "symfony-ai"
+        ]
     },
     "wordpress/php-ai-client": {
-        "stars": null,
+        "stars": 315,
         "topics": []
     },
     "dykyi-roman/awesome-claude-code": {
-        "stars": null,
+        "stars": 111,
         "topics": []
     },
     "tensorflow/tfjs": {
-        "stars": null,
+        "stars": 19153,
+        "topics": [
+            "dl",
+            "deep-neural-network",
+            "gpu-acceleration",
+            "javascript",
+            "ml",
+            "neural-network",
+            "typescript",
+            "wasm",
+            "web-assembly",
+            "webgl"
+        ]
+    },
+    "nimabm/php-ml-extension": {
+        "stars": 2,
+        "topics": [
+            "ai",
+            "ml",
+            "neural-network",
+            "php"
+        ]
+    },
+    "lcmialichi/php-gpu-tensors": {
+        "stars": 23,
+        "topics": [
+            "cuda-kernel",
+            "cuda-programming",
+            "dl",
+            "gpu-computing",
+            "high-performance-computing",
+            "hpc",
+            "jit-compiler",
+            "ml",
+            "nvidia",
+            "nvidia-cuda",
+            "parallel-computing",
+            "php",
+            "php-extension",
+            "php8",
+            "scientific-computing",
+            "tensors",
+            "zend-engine"
+        ]
+    },
+    "zaber-dev/phpllm": {
+        "stars": 27,
+        "topics": [
+            "ai",
+            "composer-package",
+            "embeddings",
+            "gguf",
+            "inference",
+            "laravel",
+            "learn",
+            "llama-cpp",
+            "llm",
+            "local-llm",
+            "ollama",
+            "openai-api",
+            "php",
+            "rag",
+            "shared-hosting",
+            "structured-output",
+            "tool-calling",
+            "wordpress"
+        ]
+    },
+    "zephir-lang/zephir": {
+        "stars": 3378,
+        "topics": [
+            "c",
+            "hacktoberfest",
+            "phalcon",
+            "php",
+            "php-extension",
+            "php-extensions",
+            "php-internals",
+            "skeleton",
+            "zephir"
+        ]
+    },
+    "papi-ai/papi-core": {
+        "stars": 8,
+        "topics": []
+    },
+    "runapi-ai/gpt-image-2-php": {
+        "stars": 0,
+        "topics": [
+            "api",
+            "composer",
+            "gpt-image-2",
+            "gpt-image-2-api",
+            "packagist",
+            "php",
+            "runapi",
+            "runapi-ai",
+            "sdk"
+        ]
+    },
+    "twdnhfr/laravel-bes-rag": {
+        "stars": 6,
         "topics": []
     }
 }

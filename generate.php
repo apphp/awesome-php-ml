@@ -148,8 +148,6 @@ function httpGet(string $url, array $headers): array
             defined('CURLINFO_RESPONSE_CODE') ? CURLINFO_RESPONSE_CODE : CURLINFO_HTTP_CODE
         );
 
-        curl_close($ch);
-
         return [
             'status' => $status,
             'body' => is_string($body) ? $body : '',
@@ -165,11 +163,18 @@ function httpGet(string $url, array $headers): array
         ],
     ]);
 
-    $body = @file_get_contents($url, false, $context);
+    $body = false;
     $status = 0;
+    $stream = @fopen($url, 'r', false, $context);
 
-    if (isset($http_response_header[0]) && preg_match('/\s(\d{3})\s/', $http_response_header[0], $m)) {
-        $status = (int) $m[1];
+    if ($stream !== false) {
+        $responseHeaders = stream_get_meta_data($stream)['wrapper_data'] ?? [];
+        $body = stream_get_contents($stream);
+        fclose($stream);
+
+        if (isset($responseHeaders[0]) && preg_match('/\s(\d{3})\s/', $responseHeaders[0], $m)) {
+            $status = (int) $m[1];
+        }
     }
 
     return [
@@ -255,6 +260,8 @@ foreach ($lines as $line) {
 
             $needsMetaRefresh = $starsCacheExpired || !$hasCachedStars || !$hasCachedTopics;
 
+            $oldStars = $cacheEntry['stars'];
+
             if ($needsMetaRefresh) {
                 echo " | fetching repo meta for {$owner}/{$repo}";
                 $metaResult = fetchGitHubRepoMeta($owner, $repo);
@@ -295,7 +302,9 @@ foreach ($lines as $line) {
             $stars = $cacheEntry['stars'];
             $topics = $cacheEntry['topics'];
 
-            if ($stars !== null) {
+            if ($stars !== null && $oldStars !== null && $oldStars !== $stars) {
+                echo " | ⭐ {$oldStars} → {$stars} (" . sprintf('%+d', $stars - $oldStars) . ')';
+            } elseif ($stars !== null) {
                 echo " | ⭐ {$stars}";
             } else {
                 echo " | stars unavailable";
