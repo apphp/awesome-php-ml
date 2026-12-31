@@ -406,6 +406,10 @@ Not all projects are tagged yet – we're gradually adding markers as the ecosys
 - 🌟 [laravel/scout](https://github.com/laravel/scout "Link to resource") – ![GitHub stars](https://img.shields.io/github/stars/laravel/scout?style=social) – Search abstraction (useful for vector search)
 - [teamtnt/laravel-scout-tntsearch-driver](https://github.com/teamtnt/laravel-scout-tntsearch-driver "Link to resource") – Local full-text search
 
+### Machine Learning
+
+- 🧪 [beziworld/laravel-ml](https://github.com/Beziworld/laravel-ml "Link to resource") – Laravel-first classic ML on Rubix ML 3: Eloquent datasets, model classes, queued training, cross-validation reports, and versioned signed models with promotion and rollback (experimental)
+
 ---
 
 ## Symfony & Framework Integrations
